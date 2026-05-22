@@ -1,0 +1,34 @@
+footer {
+  padding: 60px 0 74px 0;
+  background-color: #023957;
+}
+.btn {
+  height: 50px;
+  background-color: #09a7ca;
+  width: 100px;
+  color: white;
+}
+
+.footer_box {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  color: white;
+}
+.footer_box p {
+  color: rgba(255, 255, 255, 0.677);
+}
+.pp {
+  text-align: center;
+}
+.footer_mini_box {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+.footer_mini_box h1 {
+  margin-bottom: 17px;
+}
+.pp{
+  margin-top: 25px;
+}

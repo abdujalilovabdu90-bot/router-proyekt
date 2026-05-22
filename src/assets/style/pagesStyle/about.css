@@ -1,0 +1,13 @@
+.about{
+    padding: 60px 0 74px 0;
+}
+.about_box{
+    display: flex;
+    justify-content: space-between;
+}
+.about_mini_box{
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    margin-top: 80px;
+}

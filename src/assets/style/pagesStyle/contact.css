@@ -1,0 +1,35 @@
+.logotip {
+  height: 500px;
+  width: 500px;
+}
+.contact {
+  padding: 60px 0 74px 0;
+}
+.contact_box {
+  background-color: #29282850;
+  display: flex;
+}
+.inp1 {
+  height: 30px;
+  width: 250px;
+}
+.mini_contact {
+  margin-top: 100px;
+  margin-left: 60px;
+}
+.mini_mini_contact {
+  display: flex;
+  gap: 15px;
+  padding-top: 30px;
+}
+.inp{
+    margin-top: 20px;
+    height: 100px;
+    width: 520px;
+}
+.bbb{
+    height: 50px;
+    width: 100px;
+    background: linear-gradient(104.58deg, #056088 10.57%, #09A7CA 96.62%);
+    margin-top: 40px;
+}

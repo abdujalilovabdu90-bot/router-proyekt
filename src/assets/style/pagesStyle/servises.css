@@ -1,0 +1,52 @@
+.services {
+  padding: 60px 0 74px 0;
+}
+.box5 {
+  height: 170px;
+  width: 210px;
+  background-image: url(../../images/3.svg);
+  background-repeat: no-repeat;
+  background-size: cover;
+  background-position: center;
+  color: white;
+  align-items: center;
+  padding-left: 20px;
+  padding-top: 20px;
+}
+.box6 {
+  height: 170px;
+  width: 200px;
+  align-items: center;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+.box7 {
+  height: 170px;
+  width: 200px;
+  align-items: center;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+.box8 {
+  height: 170px;
+  width: 200px;
+  align-items: center;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+.services_box {
+  display: flex;
+  justify-content: space-between;
+}
+.rasm_box{
+    display: flex;
+}
+.boxx{
+    display: flex;
+    flex-direction: column;
+    gap: 40px;
+    margin-top: 40px;
+}

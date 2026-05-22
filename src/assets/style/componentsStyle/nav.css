@@ -1,0 +1,15 @@
+.nav_list{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 40px;
+}
+.nav_box{
+    display: flex;
+    justify-content: space-between;
+    padding-top: 20px;
+}
+.img{
+    height: 50px;
+    width: 50px;
+}

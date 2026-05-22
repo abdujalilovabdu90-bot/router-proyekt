@@ -1,0 +1,12 @@
+@import "./common/common.css";
+
+@import "./componentsStyle/footer.css";
+@import "./componentsStyle/header.css";
+@import "./componentsStyle/intro.css";
+@import "./componentsStyle/nav.css";
+
+@import "./pagesStyle/about.css";
+@import "./pagesStyle/contact.css";
+@import "./pagesStyle/gallery.css";
+@import "./pagesStyle/home.css";
+@import "./pagesStyle/servises.css";
